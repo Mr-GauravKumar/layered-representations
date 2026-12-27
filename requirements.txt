@@ -1,0 +1,13 @@
+torch
+transformers>=4.46
+diffusers>=0.33
+accelerate
+pycocotools
+opencv-python-headless
+pillow
+numpy
+scipy
+matplotlib
+gradio
+python-docx
+python-pptx
