@@ -1,0 +1,103 @@
+{
+  "recomposition_psnr_db": 29.56,
+  "layers": [
+    {
+      "order_near_to_far": 0,
+      "name": "person_1",
+      "group": "person",
+      "depth": 0.7874,
+      "file": "00_person_1.png"
+    },
+    {
+      "order_near_to_far": 1,
+      "name": "person_2",
+      "group": "person",
+      "depth": 0.767,
+      "file": "01_person_2.png"
+    },
+    {
+      "order_near_to_far": 2,
+      "name": "person_3",
+      "group": "person",
+      "depth": 0.6074,
+      "file": "02_person_3.png"
+    },
+    {
+      "order_near_to_far": 3,
+      "name": "person_4",
+      "group": "person",
+      "depth": 0.6062,
+      "file": "03_person_4.png"
+    },
+    {
+      "order_near_to_far": 4,
+      "name": "person_5",
+      "group": "person",
+      "depth": 0.6011,
+      "file": "04_person_5.png"
+    },
+    {
+      "order_near_to_far": 5,
+      "name": "person_6",
+      "group": "person",
+      "depth": 0.5984,
+      "file": "05_person_6.png"
+    },
+    {
+      "order_near_to_far": 6,
+      "name": "person_7",
+      "group": "person",
+      "depth": 0.5896,
+      "file": "06_person_7.png"
+    },
+    {
+      "order_near_to_far": 7,
+      "name": "person_8",
+      "group": "person",
+      "depth": 0.475,
+      "file": "07_person_8.png"
+    },
+    {
+      "order_near_to_far": 8,
+      "name": "person_9",
+      "group": "person",
+      "depth": 0.4535,
+      "file": "08_person_9.png"
+    },
+    {
+      "order_near_to_far": 9,
+      "name": "person_10",
+      "group": "person",
+      "depth": 0.3501,
+      "file": "09_person_10.png"
+    },
+    {
+      "order_near_to_far": 10,
+      "name": "person_11",
+      "group": "person",
+      "depth": 0.3236,
+      "file": "10_person_11.png"
+    },
+    {
+      "order_near_to_far": 11,
+      "name": "person_12",
+      "group": "person",
+      "depth": 0.2654,
+      "file": "11_person_12.png"
+    },
+    {
+      "order_near_to_far": 12,
+      "name": "background_near",
+      "group": "background",
+      "depth": 0.5135,
+      "file": "12_background_near.png"
+    },
+    {
+      "order_near_to_far": 13,
+      "name": "background_far",
+      "group": "background",
+      "depth": 0.2525,
+      "file": "13_background_far.png"
+    }
+  ]
+}
