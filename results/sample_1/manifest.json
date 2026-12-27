@@ -1,0 +1,40 @@
+{
+  "recomposition_psnr_db": 36.42,
+  "layers": [
+    {
+      "order_near_to_far": 0,
+      "name": "person_1",
+      "group": "person",
+      "depth": 0.7117,
+      "file": "00_person_1.png"
+    },
+    {
+      "order_near_to_far": 1,
+      "name": "person_2",
+      "group": "person",
+      "depth": 0.2918,
+      "file": "01_person_2.png"
+    },
+    {
+      "order_near_to_far": 2,
+      "name": "person_3",
+      "group": "person",
+      "depth": 0.1195,
+      "file": "02_person_3.png"
+    },
+    {
+      "order_near_to_far": 3,
+      "name": "background_near",
+      "group": "background",
+      "depth": 0.577,
+      "file": "03_background_near.png"
+    },
+    {
+      "order_near_to_far": 4,
+      "name": "background_far",
+      "group": "background",
+      "depth": 0.1101,
+      "file": "04_background_far.png"
+    }
+  ]
+}
