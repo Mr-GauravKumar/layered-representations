@@ -1,0 +1,26 @@
+{
+  "recomposition_psnr_db": 51.18,
+  "layers": [
+    {
+      "order_near_to_far": 0,
+      "name": "furniture_1",
+      "group": "furniture",
+      "depth": 0.2916,
+      "file": "00_furniture_1.png"
+    },
+    {
+      "order_near_to_far": 1,
+      "name": "background_near",
+      "group": "background",
+      "depth": 0.3073,
+      "file": "01_background_near.png"
+    },
+    {
+      "order_near_to_far": 2,
+      "name": "background_far",
+      "group": "background",
+      "depth": 0.1022,
+      "file": "02_background_far.png"
+    }
+  ]
+}
