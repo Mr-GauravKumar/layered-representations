@@ -1,0 +1,50 @@
+{
+  "n_test": 500,
+  "segmentation": {
+    "All background": {
+      "iou": {
+        "background": 0.7073,
+        "person": 0.0,
+        "animal": 0.0,
+        "vehicle": 0.0,
+        "furniture": 0.0,
+        "object": 0.0
+      },
+      "miou": 0.1179,
+      "pixel_acc": 0.7073,
+      "seconds_per_image": 0.011
+    },
+    "SegFormer-B1 (fine-tuned)": {
+      "iou": {
+        "background": 0.8584,
+        "person": 0.7638,
+        "animal": 0.823,
+        "vehicle": 0.645,
+        "furniture": 0.3728,
+        "object": 0.5206
+      },
+      "miou": 0.6639,
+      "pixel_acc": 0.8745,
+      "seconds_per_image": 0.046
+    },
+    "Mask2Former (pretrained)": {
+      "iou": {
+        "background": 0.8857,
+        "person": 0.8281,
+        "animal": 0.8382,
+        "vehicle": 0.7535,
+        "furniture": 0.486,
+        "object": 0.5786
+      },
+      "miou": 0.7284,
+      "pixel_acc": 0.8949,
+      "seconds_per_image": 0.095
+    }
+  },
+  "layers": {
+    "n_images": 20,
+    "mean_psnr_db": 49.22,
+    "mean_layers": 5.0,
+    "mean_seconds": 4.3
+  }
+}

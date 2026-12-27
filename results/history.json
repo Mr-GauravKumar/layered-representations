@@ -1,0 +1,107 @@
+{
+  "config": {
+    "images": "data/val2017",
+    "ann": "data/annotations/instances_val2017.json",
+    "model": "nvidia/mit-b1",
+    "out": "checkpoints/best",
+    "epochs": 6,
+    "batch": 8,
+    "size": 512,
+    "lr": 6e-05,
+    "workers": 2
+  },
+  "n_train": 4000,
+  "n_val": 500,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7483,
+      "minutes": 2.3,
+      "iou": {
+        "background": 0.8351,
+        "person": 0.6805,
+        "animal": 0.6789,
+        "vehicle": 0.5361,
+        "furniture": 0.1475,
+        "object": 0.4113
+      },
+      "miou": 0.5483,
+      "pixel_acc": 0.8433
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4883,
+      "minutes": 2.2,
+      "iou": {
+        "background": 0.8521,
+        "person": 0.7387,
+        "animal": 0.7443,
+        "vehicle": 0.6353,
+        "furniture": 0.3287,
+        "object": 0.4799
+      },
+      "miou": 0.6298,
+      "pixel_acc": 0.8654
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4185,
+      "minutes": 2.2,
+      "iou": {
+        "background": 0.8546,
+        "person": 0.762,
+        "animal": 0.7615,
+        "vehicle": 0.6469,
+        "furniture": 0.3726,
+        "object": 0.4931
+      },
+      "miou": 0.6484,
+      "pixel_acc": 0.8699
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3799,
+      "minutes": 2.2,
+      "iou": {
+        "background": 0.8606,
+        "person": 0.7644,
+        "animal": 0.7215,
+        "vehicle": 0.6533,
+        "furniture": 0.3657,
+        "object": 0.478
+      },
+      "miou": 0.6406,
+      "pixel_acc": 0.8745
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3452,
+      "minutes": 2.2,
+      "iou": {
+        "background": 0.8638,
+        "person": 0.7691,
+        "animal": 0.7584,
+        "vehicle": 0.6557,
+        "furniture": 0.3828,
+        "object": 0.4942
+      },
+      "miou": 0.654,
+      "pixel_acc": 0.8787
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.328,
+      "minutes": 2.3,
+      "iou": {
+        "background": 0.8654,
+        "person": 0.7721,
+        "animal": 0.7572,
+        "vehicle": 0.6695,
+        "furniture": 0.382,
+        "object": 0.5154
+      },
+      "miou": 0.6603,
+      "pixel_acc": 0.8806
+    }
+  ]
+}
